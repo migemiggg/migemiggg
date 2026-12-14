@@ -1,9 +1,26 @@
-### Miguel Camacho
+# Hola, soy Miguel Camacho 
+> Soy un desarrollador enfocado en construir sistemas eficientes, automatizar procesos y resolver problemas operativos. Me especializo en el desarrollo backend y la gestión de bases de datos.
 
-Software para negocios. Préstamos, talleres, agencias de autos.
+## Sobre mí 
+- ☻ Estudio Ingeniería de Software y compagino la universidad con el desarrollo en el mundo real.
+- ♜ Construyo y mantengo sistemas de gestión (ERP) para el sector financiero, integrando facturación, logística y contratos.
+- ☛ Impulsando el desarrollo de software a través de mi iniciativa **KOREX**.
+- ☁ Fuera del código, me gusta optimizar hardware, armar setups y el gaming.
 
-Casi todo lo que hago vive en repos privados de clientes. Lo público está abajo.
+---
 
-TypeScript · Next.js · Supabase · PHP · Python
+## Stack & Herramientas
+- **Lenguajes & Backend:** Python, JavaScript, Flask
+- **Bases de Datos:** PostgreSQL, SQLite, SQL
+- **AI-Driven Development:** Arquitectura Asistida, Integración de APIs, OpenAI / Copilot
+- **Operaciones:** Gestión de Servidores, Soporte IT, Git
 
-[contacto.acamacho@gmail.com](mailto:contacto.acamacho@gmail.com) · Culiacán, MX
+---
+
+## 📬 Contacto
+-  **Email:**
+> contacto.acamacho@gmail.com
+- **Freelance:**
+> https://profile.indeed.com/p/miguelalexanderc-138ybbr
+
+---
