@@ -10,8 +10,8 @@
 ---
 
 ## Stack & Herramientas
-- **Lenguajes & Backend:** Python, JavaScript, Flask
-- **Bases de Datos:** PostgreSQL, SQLite, SQL
+- **Lenguajes & Backend:** TypeScript, JavaScript, PHP, Python, Next.js, Flask
+- **Bases de Datos:** PostgreSQL, Supabase, SQLite, SQL
 - **AI-Driven Development:** Arquitectura Asistida, Integración de APIs, OpenAI / Copilot
 - **Operaciones:** Gestión de Servidores, Soporte IT, Git
 
